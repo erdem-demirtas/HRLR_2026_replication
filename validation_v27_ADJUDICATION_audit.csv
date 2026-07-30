@@ -1,0 +1,43 @@
+karar,item_id,article,method,llm_gp_ok,llm_ca_ok,llm_article_ok,llm_category,author_verdict
+2,001-121615,6,heading,1,0,1,sonuc-CA,1_confirmed_error
+11,001-212152,6,transition_single,1,0,1,sonuc-CA,1_confirmed_error
+17,001-170633,6,transition,0,1,1,GP-emsal?,2_over_flag_or_ambiguous
+22,001-188279,6,transition,0,1,1,GP-emsal?,2_over_flag_or_ambiguous
+23,001-183120,6,transition,1,0,1,sonuc-CA,2_over_flag_or_ambiguous
+29,001-97991,8,transition,0,1,1,"GP-emsal?,GP-gercek",1_confirmed_error
+30,001-224091,8,heading_single,0,0,1,A41-tasma,2_over_flag_or_ambiguous
+31,001-151056,8,transition,1,0,1,sonuc-CA,2_over_flag_or_ambiguous
+35,001-247438,8,transition_single,1,0,1,A41-tasma,2_over_flag_or_ambiguous
+36,001-215176,8,transition,0,0,0,"sonuc-CA,GP-gercek,MADDE",1_confirmed_error
+41,001-94236,8,transition,1,0,1,sonuc-CA,1_confirmed_error
+42,001-218920,8,heading,1,0,1,A41-tasma,2_over_flag_or_ambiguous
+48,001-197214,8,heading,1,0,1,A41-tasma,2_over_flag_or_ambiguous
+51,001-216630,10,transition,0,0,0,"A41-tasma,MADDE",1_confirmed_error
+54,001-161366,10,heading,0,1,1,diger,2_over_flag_or_ambiguous
+58,001-60172,10,merits_caselaw,0,1,1,diger,2_over_flag_or_ambiguous
+59,001-220573,10,heading_single,1,0,1,A41-tasma,1_confirmed_error
+62,001-168372,10,merits_caselaw,0,0,1,A41-tasma,1_confirmed_error
+63,001-78876,10,transition,0,1,1,GP-emsal?,2_over_flag_or_ambiguous
+64,001-57494,10,merits_caselaw,0,0,1,GP-gercek,1_confirmed_error
+67,001-78574,10,merits_caselaw,0,1,1,"GP-emsal?,GP-gercek",2_over_flag_or_ambiguous
+72,001-112432,10,transition,0,1,1,diger,1_confirmed_error
+73,001-237810,3,heading_single,1,0,1,A41-tasma,2_over_flag_or_ambiguous
+74,001-245390,3,heading_single,1,0,1,A41-tasma,2_over_flag_or_ambiguous
+75,001-180844,3,transition,0,1,1,diger,1_confirmed_error
+81,001-244345,3,transition_single,1,0,1,A41-tasma,2_over_flag_or_ambiguous
+82,001-196417,3,transition,1,0,0,MADDE,2_over_flag_or_ambiguous
+83,001-228153,3,heading,1,0,0,MADDE,2_over_flag_or_ambiguous
+85,001-195990,11,transition,0,1,1,GP-gercek,1_confirmed_error
+86,001-180494,11,merits_caselaw,0,1,1,"GP-emsal?,GP-gercek",1_confirmed_error
+88,001-189764,11,merits_caselaw,0,1,1,diger,2_over_flag_or_ambiguous
+89,001-57558,11,merits_caselaw,0,0,1,sonuc-CA,1_confirmed_error
+91,001-187927,11,transition,0,1,1,GP-emsal?,1_confirmed_error
+96,001-90788,9,merits_caselaw,0,0,1,GP-gercek,2_over_flag_or_ambiguous
+,001-170839,,,,,,(not in 34-case conflict guide),1_confirmed_error
+,001-171526,,,,,,(not in 34-case conflict guide),1_confirmed_error
+,001-61863,,,,,,(not in 34-case conflict guide),1_confirmed_error
+,001-148610,,,,,,(not in 34-case conflict guide),1_confirmed_error
+,001-104495,,,,,,(not in 34-case conflict guide),1_confirmed_error
+,001-201890,,,,,,(not in 34-case conflict guide),1_confirmed_error
+,001-180845,,,,,,(not in 34-case conflict guide),1_confirmed_error
+,001-196418,,,,,,(not in 34-case conflict guide),1_confirmed_error
